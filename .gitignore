@@ -1,0 +1,19 @@
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+api_tunnel.log
+ui_tunnel.log
+
+# Arduino
+build/
+
+# OS
+.DS_Store
+Thumbs.db
